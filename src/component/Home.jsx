@@ -13,7 +13,7 @@ export function Home() {
         <h2 className="hero-role">Full Stack <span>Developer</span></h2>
         <p className="hero-description">I build responsive, user-focused web applications with React, Node.js, Express and MongoDB. I enjoy turning ideas into clean, practical digital experiences.</p>
         <div className="hero-actions"><a className="button-primary" href="#projects">Explore projects <span>↗</span></a>
-          <a className="button-secondary" href="/Amit_Kumar_Resume.pdf" download>Download resume <span>↓</span></a></div>
+          <a className="button-secondary" href="/Amit_Kumar_Resume.pdf" download> Resume <span>↓</span></a></div>
         <div className="hero-socials"><a href="https://github.com/amitsen7379" target="_blank" rel="noreferrer">GitHub ↗</a>
         <a href="https://www.instagram.com/amit.x3043" target="_blank" rel="noreferrer">Instagram ↗</a>
         <a href="https://www.facebook.com/share/1VkLeJm8kL/" target="_blank" rel="noreferrer">Facebook ↗</a>
