@@ -7,7 +7,7 @@ import './Projects.css';
 const projects = [
     { id: 1, title: 'Expense Tracker', description: 'A smart expense tracking application to manage daily income and expenses, monitor transactions and review financial activity.', tech: ['React', 'Node.js', 'Express.js', 'MongoDB Atlas'], image: Project1Img, github: 'https://github.com/amitsen7379/Expense-Tracker-Frontend' },
     { id: 2, title: 'Job Portal', description: 'A full-stack job portal concept where job seekers can explore opportunities and recruiters can post jobs and manage applications.', tech: ['React', 'Node.js', 'Express.js', 'MongoDB Atlas'], image: Project2Img, github: 'https://github.com/amitsen7379/Job-Portal-Frontend.git' },
-    { id: 3, title: 'E-Commerce Website', description: 'A full-stack commerce platform for browsing products, managing carts, placing orders and seller-side product management.', tech: ['React', 'Node.js', 'Express.js', 'MongoDB Atlas'], image: Project3Img, github: 'https://github.com/amitsen7379/E-Commerce-Frontend.git' },
+    { id: 3, title: 'E-Commerce Website', description: 'A full-stack commerce platform for browsing products, managing carts, placing orders and seller-side product management.', tech: ['React', 'Node.js', 'Express.js', 'MongoDB Atlas'], image: Project4Img, github: 'https://github.com/amitsen7379/E-Commerce-Frontend.git' },
     { id: 4, title: 'Chat Room App', description: 'A full-stack Real-Time Chat Room Application built with the MERN stack and Socket.IO that supports instant one-on-one messaging and dynamic group chat rooms.', tech: ['React', 'Node.js', 'Express.js', 'MongoDB Atlas', 'Socket.IO'], image: Project3Img, github: 'https://github.com/amitsen7379/Chat-Room-Frontend.git' }
 ];
 export function Projects() {
