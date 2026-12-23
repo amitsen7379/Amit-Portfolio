@@ -2,6 +2,7 @@ import React from 'react';
 import Project1Img from '../assets/Project1.png';
 import Project2Img from '../assets/Project2.png';
 import Project3Img from '../assets/Project3.png';
+import Project4Img from '../assets/Project4.png';
 import './Projects.css';
 
 const projects = [
